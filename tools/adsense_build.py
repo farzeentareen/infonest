@@ -2,6 +2,8 @@
 """One-off builder: author rewrite, article expansions, 22 new posts, sitemap."""
 from __future__ import annotations
 
+import utils.transport
+import utils.session
 import os
 import re
 from pathlib import Path
